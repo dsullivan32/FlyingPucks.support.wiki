@@ -1,4 +1,4 @@
-Welcome to the FlyingPucks.support wiki!
+Welcome to the FlyingPuck.support wiki!
 
 Please Contact:
 
