@@ -1,6 +1,6 @@
 Welcome to the FlyingPuck.support wiki!
 
-Please Contact:
+For question comments or concerns, please contact:
 
 **FlyingPuckSupport**
 
